@@ -1,0 +1,15 @@
+def mess_with_vars(one, two, three):
+    one = two
+    two = three
+    three = one
+    print(one, two, three)
+
+one = ["one"]
+two = ["two"]
+three = ["three"]
+
+mess_with_vars(one, two, three)
+
+print(f"one is: {one}")
+print(f"two is: {two}")
+print(f"three is: {three}")
